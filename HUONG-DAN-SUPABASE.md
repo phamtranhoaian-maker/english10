@@ -1,5 +1,7 @@
 # Hướng dẫn bật đăng nhập tên + mã PIN (Supabase) – English 10
 
+> Web lớp 10 dùng CHUNG project Supabase với web lớp 11 (`site: "e10"` trong `supabase-config.js`). Học sinh, điểm và trang Admin của hai lớp tách riêng. Tài khoản admin dùng chung: đã tạo cho lớp 11 thì không cần tạo lại.
+
 1. **Chạy SQL** (chạy lại khi file này được cập nhật; không mất dữ liệu): Supabase → SQL Editor → New query → dán toàn bộ `supabase-setup.sql` → Run.
 2. **Tạo tài khoản admin:** Authentication → Users → Add user → Create new user (email + mật khẩu, tích *Auto Confirm User*).
    Sau đó chạy trong SQL Editor (thay email):
