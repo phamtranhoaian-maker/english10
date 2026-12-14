@@ -1,9 +1,10 @@
 /* Kết nối Supabase cho đăng nhập bằng tên đăng nhập + mã PIN.
-   Lấy ở Supabase: Project Settings → API Keys
-   - url:     Project URL, dạng https://xxxxxxxx.supabase.co
-   - anonKey: khoá "publishable" (sb_publishable_...) hoặc "anon public". KHÔNG dán khoá secret / service_role.
-   Để trống cả hai thì website chạy như cũ, không cần đăng nhập. */
+   Dùng CHUNG project Supabase với web lớp 11; "site" tách riêng học sinh từng web.
+   - url:     Project URL
+   - anonKey: khoá "publishable" (sb_publishable_...). KHÔNG dán khoá secret / service_role.
+   - site:    nhãn của web này ('e10' = lớp 10). Đừng đổi sau khi đã tạo học sinh. */
 window.E11_SUPABASE = {
-  url: "",
-  anonKey: ""
+  url: "https://nejbzcbjuiuizxutcogr.supabase.co",
+  anonKey: "sb_publishable_WmwOANuHLvyhz0F_9Y_ZKA_DAPXfNUF",
+  site: "e10"
 };
