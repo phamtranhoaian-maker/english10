@@ -431,6 +431,8 @@ footer b{color:#fff}
   <span>Tài liệu bổ trợ dành cho học sinh lớp tiếng Anh của cô Hoài An – Trường THPT chuyên Lê Quý Đôn</span>
 </div></footer>
 
+<script src="supabase-config.js"></script>
+<script src="auth.js"></script>
 <script>
 {
 /* Nội dung mỗi Unit nằm trong data/uN.json (cùng định dạng web lớp 11). Thêm Unit: thêm file, khai báo SOURCES và PDFS. */
@@ -466,7 +468,7 @@ const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){r
 const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const KEY='e10-progress',ST='e10-stats';
 const S=Object.assign({done:{},wrong:[]},lsGet(KEY,{}));
-const saveS=()=>lsSet(KEY,S);
+const saveS=()=>{lsSet(KEY,S);if(window.E11Sync)window.E11Sync(S)};
 const icon=(p,vb='0 0 24 24')=>`<svg viewBox="${vb}"><path d="${p}"/></svg>`;
 const $=s=>document.querySelector(s);
 const L='ABCDEFGH';
